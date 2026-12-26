@@ -8,7 +8,7 @@ I build three connected sites, all open where the data allows:
 
 Recent results:
 
-- A ternary scheme for 9×11×11 matrix multiplication with **716** multiplications, 5 below the [public catalogue](https://github.com/dronperminov/FastMatrixMultiplication)'s 721. Submitted in [issue 41](https://github.com/dronperminov/FastMatrixMultiplication/issues/41), not yet reviewed.
+- A ternary scheme for 9×11×11 matrix multiplication with **716** multiplications, 5 below the [public catalogue](https://github.com/dronperminov/FastMatrixMultiplication)'s 721. Submitted in [issue 41](https://github.com/dronperminov/FastMatrixMultiplication/issues/41), not yet reviewed. The search: [ternary-flip-walk](https://github.com/taiwancapex/ternary-flip-walk).
 - One Qwen3-0.6B weight matrix in [828,229 bytes](https://nullcline.taiwancapex.com/quantize) (2.1 bits per weight) within the error of 4-bit rounding on two public input sets; 1.7% over it on a third set it never saw.
 - [Twelve chip plants named a start date. Four made it.](https://hindcast.taiwancapex.com/articles/chip-plant-start-dates/)
 
