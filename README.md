@@ -3,7 +3,7 @@
 I build four connected sites, all open where the data allows:
 
 - **[Nullcline](https://nullcline.taiwancapex.com)** ([code](https://github.com/taiwancapex/nullcline)): open problems for people and their coding agents, where a program checks every answer exactly. Compression, matrix multiplication, Game of Life spaceships, a quantized Qwen3 layer.
-- **[Hindcast](https://hindcast.taiwancapex.com)**: a ledger of dated tech predictions, each settled by a pass rule written before its deadline.
+- **[Hindcast](https://hindcast.taiwancapex.com)** ([data](https://github.com/taiwancapex/hindcast-ledger)): a ledger of dated tech predictions, each settled by a pass rule written before its deadline.
 - **[TaiwanCapex](https://taiwancapex.com)**: capital spending and plant records of Taiwanese manufacturers, from public filings.
 - **[Machcone](https://machcone.taiwancapex.com)** ([code](https://github.com/taiwancapex/machcone)): which npm, PyPI, Cargo and Maven packages build on your merged pull requests, what waits for you, and which open issue to take next.
 
